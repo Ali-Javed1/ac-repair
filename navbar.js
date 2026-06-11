@@ -362,7 +362,7 @@ const newNavbarHTML = `
   <div class="custom-topbar">
     <div class="container">
       <div class="custom-topbar-left">
-        <i class="far fa-clock"></i> Opening Time: Sunday to Thursday
+        <i class="far fa-clock"></i> Opening Time: Monday to Friday
       </div>
       <div class="custom-topbar-right">
         <div class="info-item">
